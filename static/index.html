@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MediCore HMS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <section id="login">
+      <form id="loginForm" class="glass">
+        <div class="logo pulse">✚</div>
+        <h1>MediCore</h1>
+        <p>Hospital Management System</p>
+        <svg class="ecg" viewBox="0 0 300 50">
+          <path d="M0 25H80l10-18 14 36 12-28 8 10H190l10-18 14 36 12-18H300" />
+        </svg>
+        <label>Username<input name="username" value="admin" required /></label>
+        <label
+          >Password<input name="password" type="password" placeholder="admin123" required
+        /></label>
+        <button class="btn">Sign in</button>
+      </form>
+    </section>
+    <div id="app" hidden>
+      <aside class="glass">
+        <div class="brand"><span class="logo">✚</span><b>MediCore</b></div>
+        <nav id="nav"></nav>
+        <button class="ghost" id="theme">◐ Theme</button
+        ><button class="ghost" id="logout">⏻ Logout</button>
+      </aside>
+      <main>
+        <header>
+          <h2 id="title"></h2>
+          <div class="tools" id="tools"></div>
+        </header>
+        <div id="view"></div>
+      </main>
+    </div>
+    <dialog id="modal" class="glass"><form id="form"></form></dialog>
+    <div id="toasts"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
